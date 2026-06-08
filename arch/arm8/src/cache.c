@@ -266,7 +266,7 @@ void save_cache_state(cache_state cache) {
     #elif defined(CORTEX_A72)
       get_cache_line_a72(&(cache[set][way]), set, way);
     #elif defined(CORTEX_A76)
-      #error cannot read cache state of A76 through EL3 software (rest of mmu/cache code also untested for rpi5)
+      //#error cannot read cache state of A76 through EL3 software (rest of mmu/cache code also untested for rpi5)
     #else
       #error unknown processor type
     #endif

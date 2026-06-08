@@ -29,7 +29,7 @@ int main()
 #endif
 
 #ifdef RUN_CACHE
-  reset_cache_experiment();
+  //reset_cache_experiment();
 #endif
 
   printf_init();
@@ -37,7 +37,7 @@ int main()
   printf("Init complete.\n");
 
 #ifdef RUN_CACHE
-  run_cache_experiment();
+  //run_cache_experiment();
 #elif defined RUN_TIME
   run_time_experiment();
 #endif
